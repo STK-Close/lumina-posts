@@ -1,0 +1,600 @@
+{
+ "reviewer": "independent visual review (a separate Claude agent)",
+ "reviewed": "2026-11-28T15:43:06+00:00",
+ "items": {
+  "video/lumina-intro-reel.mp4": {
+   "sha256": "51c10305a4e05954f38c4d42ffcd9627b3b2515f67428185819e552a90775a04",
+   "verdict": "pass",
+   "seen": "0s: near-black, logo fading in. 1s: 'LUMINA' wordmark with 'WEAR THE REVOLUTION' beneath, gold on black with glow (crown not yet visible). 2s-6s: gold crown above 'LUMINA', 'WEAR THE REVOLUTION' beneath, steady hold. 7s: fading out to black.",
+   "issues": [],
+   "notes": [
+    "Crown appears a second after the wordmark (staged reveal); plan says both fade in from black, which is what happens.",
+    "'WEAR THE REVOLUTION' line is small at phone size but legible."
+   ]
+  },
+  "video/marks-reel.mp4": {
+   "sha256": "fc7b1b054a45bb733541e8ff95744c186c966bf9ac97045235d5184c23ea4be4",
+   "verdict": "pass",
+   "seen": "Header 'REBELLION' small at top throughout the product frames. 0-2s: winged sword close-up on black fabric with LC below, caption 'THE WINGED SWORD.'. 3s: crossfade to compass seal (caption texts overlapping during fade). 4-5s: compass seal ('POWER IS TAKEN', 'LEGACIES ARE WRITTEN IN BLOOD', 'THEY DO NOT BEND', 'THEY BREAK' around the ring), caption 'THE COMPASS.'. 6s: crossfade. 7-9s: crowned LC with laurel on a sleeve, caption 'THE CROWNED LC.'. 10s: crossfade to end card. 11-14s: crown, 'REBELLION', rule, 'OPENS APRIL 22'.",
+   "issues": [],
+   "notes": [
+    "Overlapping captions at 3s, 6s and 10s are crossfade transitions, not layout errors.",
+    "Captions appear in planned order: The winged sword. / The compass. / The crowned LC. / Opens April 22."
+   ]
+  },
+  "video/shadow-reel.mp4": {
+   "sha256": "249423614decaf72a3eab8382f969e18513314cfaf2209fa1de5597d1e144295",
+   "verdict": "pass",
+   "seen": "Whole reel heavily blurred and darkened, small sharp 'REBELLION' header at top. 0-2s: shape of a man from back in a black hoodie (Empires Fall), caption 'FIVE PIECES.'. 3-6s: woman in a cream hoodie (Revolution) with only a pink smudge where the slogan is, caption 'ONE WORLD.'. 6-7s: crossfade to man from back in a black tee with a blurred gold circular seal (Power Tee), caption 'FROM THE LUMINA SAGA.' (7-9s). 10s: crossfade. 11-13s: woman from back in a cream tee with a faint gold winged shape (Rebellion Tee), caption 'IN SHADOW, FOR NOW.'. 14s: crossfade. 15-17s: woman in a black crop tee (Legacies), caption 'NAMES SOON.'. 18-21s: end card with crown, 'REBELLION', 'OPENS APRIL 22'.",
+   "issues": [],
+   "notes": [
+    "Checked frames at seconds 1, 4, 8, 12 and 16, plus full-resolution crops of the slogan areas at 1s and 4s: no slogan or name can be read ('EMPIRES FALL' and 'REVOLUTION' are now unreadable smudges).",
+    "All five pieces appear, and the six captions appear in planned order. Captions and the header stay sharp.",
+    "Overlapping captions at 6s, 10s and 14s are crossfades.",
+    "Pieces are recognizable only by colour and shape, which suits 'In shadow, for now.'"
+   ]
+  },
+  "video/empires-reel.mp4": {
+   "sha256": "bd6fefa2a125b0703d68e1ab79789fef25b3d6a0183e0b8570e9a9edd9bf0a9b",
+   "verdict": "pass",
+   "seen": "'REBELLION' small header. 0-2s: man from back in black hoodie, 'EMPIRES FALL. SHE DOESN'T.' over winged sword, compass on sleeve; caption 'THE EMPIRES / FALL HOODIE.'. 3s: crossfade. 4-5s: close-up of gold LC monogram with pink star; caption 'LC AT THE HEART.'. 6s: crossfade. 7-9s: close-up of 'EMPIRES FALL. SHE DOESN'T.' print; caption 'EMPIRES FALL. / SHE DOESN'T.'. 10s: crossfade. 11-13s: winged sword close-up with LC; caption 'THE WINGED SWORD / ACROSS THE BACK.'. 14s: crossfade. 15-17s: black fleece swirl close-up; caption 'HEAVYWEIGHT FLEECE.'. 18-21s: end card crown, 'REBELLION', 'OPENS APRIL 22'.",
+   "issues": [],
+   "notes": [
+    "All six captions appear in order; two-line captions break evenly (no single-word last line).",
+    "Fleece close-up is a little soft."
+   ]
+  },
+  "video/lineup-reel.mp4": {
+   "sha256": "0a4d11edfd6e91d2a0b4efc31472130b65e0a7f10f47d2c09909dc876fc26479",
+   "verdict": "pass",
+   "seen": "'REBELLION' small header. 0-2s: Empires Fall Hoodie from back, caption 'THE EMPIRES / FALL HOODIE'. 3s: crossfade. 4-6s: Revolution Hoodie on woman, caption 'THE / REVOLUTION HOODIE'. 7s: crossfade. 7-9s: Power Tee from back (crowned compass seal, crowned LC on sleeve), caption 'THE POWER TEE'. 10s: crossfade. 11-13s: cream Rebellion Tee from back ('WE ARE THE REBELLION' over winged sword, LC on sleeve), caption 'THE REBELLION TEE'. 14s: crossfade. 15-17s: Legacies Crop Tee, caption 'THE LEGACIES CROP TEE'. 18-21s: end card crown, 'REBELLION', 'APRIL 22 · 10 AM EASTERN'.",
+   "issues": [],
+   "notes": [
+    "All five pieces shown and named in planned order; end card has date and time matching the caption.",
+    "'THE / REVOLUTION HOODIE' breaks with 'THE' alone on the first line: not a widow (last line has two words) but an awkward break worth evening out.",
+    "Legacies frames show a second model cut off at the right edge."
+   ]
+  },
+  "video/launch-reel.mp4": {
+   "sha256": "e8a91caea19a2f1e196fdfb6c13e4ea077fde1a9d3d72ffa3de92dd5e9eb1926",
+   "verdict": "pass",
+   "seen": "0-2s: small 'APRIL 22' label at top, gold crown, caption 'REBELLION IS OPEN.'. 3s: crossfade. 3-6s: Empires Fall Hoodie from back, caption 'FIVE PIECES.'. 7s: crossfade. 7-10s: Revolution Hoodie, caption 'ONE WORLD.'. 10s: crossfade. 11-13s: Power Tee from back, caption 'FOURTEEN DAYS.'. 14s: crossfade. 15-17s: cream Rebellion Tee from back, caption 'UNTIL MAY 6.'. 18s: crossfade. 18-20s: Legacies Crop Tee, caption 'THEN THE ARCHIVE.'. 21s: crossfade. 21-25s: end card crown, 'REBELLION', 'OPEN NOW'.",
+   "issues": [],
+   "notes": [
+    "All five pieces are shown, and the seven captions appear in planned order.",
+    "May 6 agrees with the ig-025 caption.",
+    "Overlapping captions at 3s, 10s, 14s, 18s and 21s are crossfades.",
+    "Legacies frames show a second model cut off at the right edge."
+   ]
+  },
+  "instagram/w01-a-wear-the-revolution.jpg": {
+   "sha256": "1cba48309f5a05ca14cf08a269f1aaca7a348769460cc03c6a5e89fe3dbcfd1b",
+   "verdict": "pass",
+   "seen": "Black with gold glow. Crown; 'LUMINA'; 'WEAR THE REVOLUTION'; rule with star; italic 'A fashion house for the worlds / you can't stop reading.'",
+   "issues": [],
+   "notes": [
+    "Matches ig-003 caption."
+   ]
+  },
+  "instagram/w01-b1-what-lumina-is.jpg": {
+   "sha256": "4dc231211a400045c1b64da6969f258501b4472dd334b684feab2e66e4e422f2",
+   "verdict": "pass",
+   "seen": "Cream slide. '01' top left, 'LUMINA' top right. 'FOUR TIMES A YEAR'; 'ONE AUTHOR. / ONE WORLD. / FIVE PIECES.'; rule; italic 'Each capsule is drawn from / a featured author's fiction.'; small crown bottom left.",
+   "issues": [],
+   "notes": [
+    "Matches ig-002 caption."
+   ]
+  },
+  "instagram/w01-b2-fourteen-days.jpg": {
+   "sha256": "09cd845341c93428ca440688ca32eabc880a5f060ef591dfa9024a9e67f2925d",
+   "verdict": "pass",
+   "seen": "Cream slide. '02', 'LUMINA'. 'HOW A CAPSULE DROPS'; 'OPEN FOR / FOURTEEN DAYS. / THEN ARCHIVED.'; rule; italic 'The list gets in / a day early.'; crown bottom left.",
+   "issues": [],
+   "notes": [
+    "Matches ig-002 caption."
+   ]
+  },
+  "instagram/w01-b3-join-the-list.jpg": {
+   "sha256": "2b12f980f434aa978d4c78a1008242a7f2449a183d57bef959150d37662dc845",
+   "verdict": "pass",
+   "seen": "Black slide. '03', 'LUMINA'. Crown; 'CAPSULE 01 OPENS / APRIL 22.'; rule; 'WEAR THE REVOLUTION'.",
+   "issues": [],
+   "notes": [
+    "Matches ig-002 caption (Capsule 01 opens April 22). File name says join-the-list but the slide has no list call; the caption covers it."
+   ]
+  },
+  "instagram/w02-rebellion-announce.jpg": {
+   "sha256": "10dacce01bc4b533eb93c5f9c2fd6cf3e9f77485b9fa96b4992f44fc01fb7e5e",
+   "verdict": "pass",
+   "seen": "Black. 'CAPSULE 01 · LUMINA / × LIGIA N. CUSHMAN'; large 'REBELLION'; rule; italic 'From the world of the Lumina Saga. / Opens April 22.' (April 22 in pink).",
+   "issues": [],
+   "notes": [
+    "Matches ig-004 caption."
+   ]
+  },
+  "instagram/author-01-meet.jpg": {
+   "sha256": "8bf63d709d44c5b5d279e01be3419048d0484bfea9005a7d366bddebf20caa82",
+   "verdict": "pass",
+   "seen": "Top: portrait of the author smiling, red lips, black blazer, deep red background. Fhear's Fury book cover inset at lower right, now fully above the panel: 'From #1 Amazon bestselling fantasy author Ligia N. Cushman.', 'LIGIA N. CUSHMAN', 'FHEARS FURY', 'SOMETIMES ALL YOU NEED IS REVOLUTION'. Bottom black panel: 'THE AUTHOR · REBELLION'; 'LIGIA N. CUSHMAN'; italic 'She writes women of color into power.'",
+   "issues": [],
+   "notes": [
+    "Matches the ig-005 caption.",
+    "The small print on the cover is tiny at phone size, but the title FHEARS FURY reads clearly."
+   ]
+  },
+  "instagram/author-02-book.jpg": {
+   "sha256": "06ca7b9b24515baf1cb04169f998ffac6ae12bd7c42c727cfe43c3468a017b65",
+   "verdict": "pass",
+   "seen": "Black. Centered Fhear's Fury cover ('From #1 Amazon bestselling fantasy author Ligia N. Cushman.', 'LIGIA N. CUSHMAN', 'FHEARS FURY', 'SOMETIMES ALL YOU NEED IS REVOLUTION'). Below: 'THE LUMINA SAGA · BOOK ONE'; 'FHEAR'S FURY'.",
+   "issues": [],
+   "notes": [
+    "Matches ig-006 caption.",
+    "The cover art spells the title without an apostrophe; that is the book's own cover, the Lumina type uses FHEAR'S."
+   ]
+  },
+  "instagram/author-03-world-1.jpg": {
+   "sha256": "e03c8071cbf9dec0a69c40f878495aa08201e4264b5ffbde34b1095dff9282e6",
+   "verdict": "pass",
+   "seen": "Black. '01' top left, 'FHEAR'S FURY' top right. 'WINGED ELITES.'; rule; 'THE WORLD OF THE LUMINA SAGA'; crown bottom left.",
+   "issues": [],
+   "notes": [
+    "Matches ig-007 caption."
+   ]
+  },
+  "instagram/author-04-world-2.jpg": {
+   "sha256": "0304951be0d099cf47ad70bd28605c57448054c7fb5377c23a3740bbc638ba00",
+   "verdict": "pass",
+   "seen": "Black. '02', 'FHEAR'S FURY'. 'A CITY BUILT / AROUND A STAR.'; rule; 'THE WORLD OF THE LUMINA SAGA'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches ig-007 caption."
+   ]
+  },
+  "instagram/author-05-world-3.jpg": {
+   "sha256": "50735b25e0817790094197ba368826919cab63664961254ce719d6c5b9ae0400",
+   "verdict": "pass",
+   "seen": "Black. '03', 'FHEAR'S FURY'. 'A HEROINE READY / TO BURN THE / WHOLE SKY DOWN.'; rule; 'THE WORLD OF THE LUMINA SAGA'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches ig-007 caption."
+   ]
+  },
+  "instagram/author-06-which-side.jpg": {
+   "sha256": "cf7f340b54ab7b0f93a2ada251c10c2abd56f1bab42998870899d39569c810a6",
+   "verdict": "pass",
+   "seen": "Black. '04', 'REBELLION'. 'THE CAPSULE'; 'REBELLION IS WHAT / HER REBELS / WOULD WEAR.'; rule; italic 'You don't need to have read the book / to know which side you're on.' ('on.' in pink); crown.",
+   "issues": [],
+   "notes": [
+    "Matches ig-007 caption."
+   ]
+  },
+  "instagram/piece-01-empires-fall.jpg": {
+   "sha256": "1c94ad5489bab88451f2f44994660603b2d474fb331b109266232770547ffc38",
+   "verdict": "pass",
+   "seen": "Top: man from back in black hoodie against white wings and moon; back print 'EMPIRES FALL.' (white) 'SHE DOESN'T.' (pink) over gold winged sword, LC beneath; compass on left sleeve. Bottom panel: 'REBELLION · 01'; 'THE EMPIRES FALL HOODIE'; italic 'Opens April 22.'",
+   "issues": [],
+   "notes": [
+    "Matches ig-008 caption (winged sword across the back, compass on the sleeve).",
+    "The LC under the sword is partly clipped by the bottom panel; LC 'at the heart' is not visible in a back view."
+   ]
+  },
+  "instagram/piece-02-revolution.jpg": {
+   "sha256": "6feff67ddaa94a3d01d7bc26b872d64de5d11f1cb7f09ba3523acb28bfe9c204",
+   "verdict": "pass",
+   "seen": "Top: closer crop of the woman in a cream hoodie, front print 'SOMETIMES ALL YOU NEED IS' / 'REVOLUTION' (pink) with a small gold rule; compass mark on her right sleeve at the left edge; moon-texture background. Bottom panel: 'REBELLION · 02'; 'THE REVOLUTION HOODIE'; italic 'Opens April 22.'",
+   "issues": [],
+   "notes": [
+    "The stray 'E' and line are gone (checked full size at the left edge).",
+    "Matches ig-009 caption.",
+    "The sleeve compass still looks distorted, not a clean compass, at full size."
+   ]
+  },
+  "instagram/piece-03-power.jpg": {
+   "sha256": "9a07d4958372ffcc627d58e21a17074fc35ff28e6e8305cd65cbfe7ae0dcb722",
+   "verdict": "pass",
+   "seen": "Top: man from back in black tee; back: gold crown over compass seal ('THEY BREAK · POWER IS TAKEN · LEGACIES ARE WRITTEN IN BLOOD · THEY DO NOT BEND'); crowned LC with laurel on left sleeve. Bottom panel: 'REBELLION · 03'; 'THE POWER TEE'; italic 'Opens April 22.'",
+   "issues": [],
+   "notes": [
+    "Matches ig-010 caption (crowned compass seal across the back, crowned LC on the sleeve)."
+   ]
+  },
+  "instagram/piece-04-rebellion.jpg": {
+   "sha256": "d95104e0bb6125b8b37a76e2e4b9f19291ccf25cdfc3d4616eddf93e8e087e54",
+   "verdict": "pass",
+   "seen": "Top: woman with braids from back in cream tee; back print 'WE ARE / THE REBELLION' over gold winged sword; crowned LC with laurel on right sleeve. Bottom panel: 'REBELLION · 04'; 'THE REBELLION TEE'; italic 'Opens April 22.'",
+   "issues": [],
+   "notes": [
+    "Caption says 'the crowned LC at the heart'; this back view shows the crowned LC on the sleeve. Worth confirming the caption describes the real placement.",
+    "A small LC under the sword is clipped by the bottom panel."
+   ]
+  },
+  "instagram/piece-05-legacies.jpg": {
+   "sha256": "2bd36d9f2f756882839682cca72ecb328f8e0dd40cf041655ffa6e0e1e08472e",
+   "verdict": "pass",
+   "seen": "Top: woman in black crop tee, front print 'LEGACIES / ARE WRITTEN / IN BLOOD' over a small winged sword; a second person in black partly visible at the right edge. Bottom panel: 'REBELLION · 05'; 'THE LEGACIES CROP TEE'; italic 'Opens April 22.'",
+   "issues": [],
+   "notes": [
+    "Matches ig-012 caption.",
+    "Second model cut off at the right edge looks a little cluttered."
+   ]
+  },
+  "instagram/gift-note.jpg": {
+   "sha256": "2d152ec1330493d74a8735c4e5ab2c1dd175e34342ef16dec2e3a250b1e2fb2f",
+   "verdict": "pass",
+   "seen": "Black. 'REBELLION' top right. 'A GIFT FOR A READER'; 'GIFTING / A READER?'; rule; italic 'Rebellion opens April 22, / ahead of Mother's Day.' (April 22 in pink); 'THE LIST GETS IN A DAY EARLY'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches ig-013 caption."
+   ]
+  },
+  "instagram/one-week-left.jpg": {
+   "sha256": "adbe5cb19841bfd6ea4866b9191d07fd10f77ebf09fba73e5ae1cbf6255899f1",
+   "verdict": "pass",
+   "seen": "Black. 'REBELLION'. 'OPEN NOW'; 'ONE WEEK / LEFT.' (LEFT in pink); rule; italic 'Open until May 6 at 10 AM Eastern. / Then it goes into the archive.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches ig-026 caption and its April 29 date."
+   ]
+  },
+  "instagram/last-day.jpg": {
+   "sha256": "722b223d93611b27b67ececf6aace15f30ea75ae73edf3dc11b665cc8522e610",
+   "verdict": "pass",
+   "seen": "Black. 'REBELLION'. 'OPEN NOW'; 'LAST DAY.' (DAY in pink); rule; italic 'Rebellion closes tomorrow / at 10 AM Eastern.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches ig-027 caption (posted May 5, closes May 6)."
+   ]
+  },
+  "instagram/into-the-archive.jpg": {
+   "sha256": "fe1a467f6262743920be557e159c8e55ee1ab436f9c12bf4d491fb0ff4d34f13",
+   "verdict": "pass",
+   "seen": "Black. Crown; 'CAPSULE 01 · REBELLION'; 'INTO THE / ARCHIVE.'; rule; italic 'Thank you, rebels. / The pieces live on in the lookbook / at luminaarthouse.com.'",
+   "issues": [],
+   "notes": [
+    "Matches ig-028 caption."
+   ]
+  },
+  "instagram/collab-01-your-world-worn.jpg": {
+   "sha256": "d1a4569494147d0fbe10dbb81026f4308ebc29386525bc5e4a9e3ee144213f52",
+   "verdict": "pass",
+   "seen": "Black. Crown; 'LUMINA · FOR AUTHORS'; 'YOUR / WORLD, WORN.'; rule; italic 'Your readers already carry your world. / Let them wear it.'; 'LUMINAARTHOUSE.COM'.",
+   "issues": [],
+   "notes": [
+    "Matches au-001 caption."
+   ]
+  },
+  "instagram/collab-02-three-in-2027.jpg": {
+   "sha256": "6ecb2e9db6f6dd3b79d077b19d73e2d95b9cb8c4ac3c8854500ccf6bf38ce83b",
+   "verdict": "pass",
+   "seen": "Black. 'AUTHORS WANTED'; 'THREE AUTHORS. / THREE WORLDS.'; rule; italic 'We are choosing / our next three authors.'; 'APPLY AT LUMINAARTHOUSE.COM'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-003 caption."
+   ]
+  },
+  "instagram/collab-03-how-0-cover.jpg": {
+   "sha256": "6b7552de8e5e11ee68718254cdd84374fcb10f42442170dc30f5491a476a3d45",
+   "verdict": "pass",
+   "seen": "Black. 'FOR AUTHORS'. 'HOW IT WORKS'; 'YOU BRING / THE STORY. / WE BRING / THE REST.'; rule; italic 'Design, photography, launch / and every order.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-002 caption."
+   ]
+  },
+  "instagram/collab-03-how-1.jpg": {
+   "sha256": "772e5b8369a9fa28b756b74222668e1b7b4a1ea303d591afd2aba263c9395d1a",
+   "verdict": "pass",
+   "seen": "Cream. 'FOR AUTHORS'. Large '01'; 'APPLY.'; rule; italic 'Tell us about your book, / your readers and your world.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-002 caption."
+   ]
+  },
+  "instagram/collab-03-how-2.jpg": {
+   "sha256": "7858d1a2100748a1f3881e31679865f8d28a0f25aa33d4d2b8ad0d16f4c95a8e",
+   "verdict": "pass",
+   "seen": "Cream. 'FOR AUTHORS'. Large '02'; 'DESIGN.'; rule; italic 'Our studio builds a capsule / from your world. Nothing is made / without your approval.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-002 caption (caption says 'designs', image says 'builds'; same meaning)."
+   ]
+  },
+  "instagram/collab-03-how-3.jpg": {
+   "sha256": "c6dbf2a65778d2ee60e71dd31f6dfeb9353f0e407f6d857061b067de7d85b081",
+   "verdict": "pass",
+   "seen": "Cream. 'FOR AUTHORS'. Large '03'; 'LAUNCH.'; rule; italic 'Campaign photography and / a two-week drop built around / you and your readers.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-002 caption."
+   ]
+  },
+  "instagram/collab-03-how-4.jpg": {
+   "sha256": "3200dd807ee6a3cdc36002a1f854545516dc4afa9df94da1b18d86e27b0c3a14",
+   "verdict": "pass",
+   "seen": "Cream. 'FOR AUTHORS'. Large '04'; 'ROYALTIES.'; rule; italic 'Paid every month. Nothing to buy, / store or ship.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-002 caption."
+   ]
+  },
+  "instagram/collab-04-receive-a.jpg": {
+   "sha256": "438e0c7d0f74710fff10ebaf231ae57607cc295d1c2f218eab059a17a54584f4",
+   "verdict": "pass",
+   "seen": "Black. 'FOR AUTHORS'. 'WHAT YOU RECEIVE'; italic 'A capsule designed around / your book, at no cost to you.'; divider; 'Campaign photography / and launch marketing.'; divider; 'An author spotlight, with links / to your book and your website.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-004 caption."
+   ]
+  },
+  "instagram/collab-04-receive-b.jpg": {
+   "sha256": "b2d343ec24de8d8da329993eefc6847f7f743e3b9ae4907366247b39506f0010",
+   "verdict": "pass",
+   "seen": "Black. 'FOR AUTHORS'. 'AND MORE'; italic 'Your pieces shown at reader events, / even the ones you can't attend.'; divider; 'Every order, shipment and / customer handled for you.'; divider; 'A clear royalty statement each month.'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-004 caption."
+   ]
+  },
+  "instagram/collab-05-openings.jpg": {
+   "sha256": "45033a0c9d0648724695f20a2bbf60809d0879737c88c52fbb82c223af8a160d",
+   "verdict": "pass",
+   "seen": "Cream. 'FOR AUTHORS'. 'THE NEXT THREE OPENINGS'; 'JULY 22, 2027' / 'Summer reading, before convention season'; 'OCTOBER 21, 2027' / 'Autumn, ahead of holiday gifting'; 'JANUARY 20, 2028' / 'A new year, a new world'; rule; 'APPLY AT LUMINAARTHOUSE.COM'; crown.",
+   "issues": [],
+   "notes": [
+    "Dates match au-005 caption."
+   ]
+  },
+  "instagram/collab-06-they-know-the-symbol.jpg": {
+   "sha256": "ddb710bac51d7a8e721bbeca09aed122733804a52e9466186106abe3535aaaac",
+   "verdict": "pass",
+   "seen": "Black. 'FOR AUTHORS'. 'YOUR READERS / ALREADY KNOW / THE SYMBOL.'; rule; italic 'Now they can wear it.'; 'APPLY AT LUMINAARTHOUSE.COM'; crown.",
+   "issues": [],
+   "notes": [
+    "Matches au-006 caption."
+   ]
+  },
+  "instagram/collab-07-left-1.jpg": {
+   "sha256": "0fa7d6cadd8002daf0bcbec940a56355377204a7ce75e2e06c4a99e905cf7924",
+   "verdict": "pass",
+   "seen": "Black. Crown; 'AUTHORS WANTED'; 'ONE OPENING / IS LEFT.'; rule; italic 'The last one this round. Your world could be next.'; 'APPLY AT LUMINAARTHOUSE.COM'.",
+   "issues": [],
+   "notes": [
+    "Not used by any post in schedule.json; nothing to match against."
+   ]
+  },
+  "instagram/collab-07-left-2.jpg": {
+   "sha256": "957352d600e1a24538266fe03c256d3df1e5e8037840d5b5adb97567a150745a",
+   "verdict": "pass",
+   "seen": "Black. Crown; 'AUTHORS WANTED'; 'TWO OPENINGS / ARE LEFT.'; rule; italic 'Four authors a year. Your world could be next.'; 'APPLY AT LUMINAARTHOUSE.COM'.",
+   "issues": [],
+   "notes": [
+    "Not used by any post in schedule.json; nothing to match against."
+   ]
+  },
+  "instagram/collab-07-left-3.jpg": {
+   "sha256": "22b013c895e0245e9c1928c127a13d7d439fd225917fcd17d55b4326ef3503d8",
+   "verdict": "pass",
+   "seen": "Black. Crown; 'AUTHORS WANTED'; 'THREE OPENINGS / ARE LEFT.'; rule; italic 'Four authors a year. Your world could be next.'; 'APPLY AT LUMINAARTHOUSE.COM'.",
+   "issues": [],
+   "notes": [
+    "Matches au-007 caption."
+   ]
+  },
+  "stories/story-collab-left-1.jpg": {
+   "sha256": "ef0709ed5eb132c36c25ccdd0fdb6cf572169afac7f5d07f90e34f1c49f6a49e",
+   "verdict": "pass",
+   "seen": "9:16 black. Crown; 'AUTHORS WANTED'; 'ONE OPENING / IS LEFT.'; rule; italic 'The last one this round. Your world could be next.'; 'APPLY AT LUMINAARTHOUSE.COM'. Top and bottom thirds empty.",
+   "issues": [],
+   "notes": [
+    "Not used by any post in schedule.json."
+   ]
+  },
+  "stories/story-collab-left-2.jpg": {
+   "sha256": "d16e70f01125f53984b1c1719c5711167550101b8994c340ec0e0460f7f1572f",
+   "verdict": "pass",
+   "seen": "9:16 black. Crown; 'AUTHORS WANTED'; 'TWO OPENINGS / ARE LEFT.'; rule; italic 'Four authors a year. Your world could be next.'; 'APPLY AT LUMINAARTHOUSE.COM'.",
+   "issues": [],
+   "notes": [
+    "Not used by any post in schedule.json."
+   ]
+  },
+  "stories/story-collab-left-3.jpg": {
+   "sha256": "83c6d714c8c220925a6c612dda807766ef28044309d4bcb8e130afe2433907f6",
+   "verdict": "pass",
+   "seen": "9:16 black. Crown; 'AUTHORS WANTED'; 'THREE OPENINGS / ARE LEFT.'; rule; italic 'Four authors a year. Your world could be next.'; 'APPLY AT LUMINAARTHOUSE.COM'.",
+   "issues": [],
+   "notes": [
+    "Story st-a01 (May 10); consistent with au-007."
+   ]
+  },
+  "stories/story-countdown-01.jpg": {
+   "sha256": "721b11a3d7e7d659641630ca761f929a2b86b28730a4e555e27688bf07633dec",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '1'; 'DAY'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 1 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-02.jpg": {
+   "sha256": "17e86d6bb47c05a2edfc267273cbac3bb350bab8722c7d70ed75fd3c8ce6e255",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '2'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 2 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-03.jpg": {
+   "sha256": "db690ae67487572831abccf9e073659d98b82be9a26ef97c3d2fa6a6f37c6ea5",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '3'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 3 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-04.jpg": {
+   "sha256": "29817726a92ca3db45679990bd802e99402f81e97c6b9f99d9d70a38ae78a1f7",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '4'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 4 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-05.jpg": {
+   "sha256": "aab35116f8138bdcda048775b276c0d9c8c3963915dfd41678602078f861bc5f",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '5'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 5 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-06.jpg": {
+   "sha256": "5ad1d0e7a6617e6de9f9b501d3889e0441e980cfa54efcabaf1b5acdfb60d1d3",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '6'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 6 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-07.jpg": {
+   "sha256": "ea2c36f4920a45ce1844c66595a800f6c647e75183a334c7d6d733c1748c0b6b",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '7'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 7 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-10.jpg": {
+   "sha256": "cfb90354f474c08aa2d386f1a94eaadef19e0244a81d523a7111171d2eb4d0b6",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '10'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 10 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-17.jpg": {
+   "sha256": "7d76e6dac658ccd089031c3930eb469e6af9bec117b05911601dc72eef994e6a",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '17'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 17 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-24.jpg": {
+   "sha256": "51828b77053229ea9766ffc16f82ed8d81925825176f35903c01bc1d5ae8e9e7",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '24'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 24 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-31.jpg": {
+   "sha256": "b4d93dbf67c0845817bf7d197ebc245d3d2bc51057a1f745e07c91c8f0e202c8",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '31'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 31 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-38.jpg": {
+   "sha256": "50acf33ec84ecee0da913ceb46979b77b54a986dea60b8dd407c3f9cd15d9539",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '38'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 38 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-45.jpg": {
+   "sha256": "3df6cd94d8b538241b3c028b8603a68a02a3813bda58e60d0ce550e75771ec7f",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '45'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 45 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-52.jpg": {
+   "sha256": "49cb6c32b8f54cb37746818412e10ad5934e44849277e314e00e89aaceb18e45",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '52'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 52 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-59.jpg": {
+   "sha256": "31cbb3f6eefa31371657b53405ac50d69b948c6da76801fac299ba9d66771696",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '59'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 59 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-66.jpg": {
+   "sha256": "a33feca8e561733f755221663a723a1f75d851afcf68f300148bad6bea72b5be",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '66'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 66 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-73.jpg": {
+   "sha256": "530e41aaa0aea8ddef140486bcf36a197ef1201c078eba5b5fcba7f5031316d8",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '73'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 73 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-countdown-80.jpg": {
+   "sha256": "24dac17b4142e0ef5d22144587850dab59569051bffd216a7cf7f546a1f1ea45",
+   "verdict": "pass",
+   "seen": "Black background with soft gold glow. Top to bottom: gold crown; 'REBELLION OPENS IN'; large numeral '80'; 'DAYS'; thin rule with star; 'April 22 · 10 AM Eastern'; 'WEAR THE REVOLUTION'. Lower third empty.",
+   "issues": [],
+   "notes": [
+    "Number 80 matches the file name and the days left to April 22 on its post date.",
+    "Text is small at phone size for the date line but readable."
+   ]
+  },
+  "stories/story-early-door.jpg": {
+   "sha256": "4b0af97b6acbec4a058dad8748154ba749d8e072783c72630f619c70bbf4550b",
+   "verdict": "pass",
+   "seen": "9:16 black. Crown; 'FOR THE LIST'; 'THE EARLY DOOR / IS OPEN.'; rule; italic 'Your early link is in your inbox. / Everyone else: tomorrow at / 10 AM Eastern.'; 'WEAR THE REVOLUTION'.",
+   "issues": [],
+   "notes": [
+    "Posted April 21 at 19:00, so 'tomorrow at 10 AM Eastern' is April 22 at 10 AM: correct."
+   ]
+  }
+ }
+}

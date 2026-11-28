@@ -1,0 +1,1250 @@
+{
+ "checked": "2026-11-28T15:42:31.833Z",
+ "tool": "promo-maker media check (e9ca1ac), Lumina runner",
+ "note": "Each file passed only if problems is empty. The posting check compares a file's sha256 with this report and with check/visual-review.json before posting it. Contact sheets: one frame a second, left to right, top to bottom.",
+ "items": [
+  {
+   "kind": "video",
+   "file": "video/marks-reel.mp4",
+   "sha256": "fc7b1b054a45bb733541e8ff95744c186c966bf9ac97045235d5184c23ea4be4",
+   "problems": [],
+   "notes": [
+    "silent audio track, as planned",
+    "caption on screen in 12 of 15 sampled seconds",
+    "14.6 seconds, 1080 by 1920, 15 frames sampled"
+   ],
+   "seconds": 14.6,
+   "sheet": "sheets/video-marks-reel-sheet.png",
+   "plan": {
+    "post": "ig-020",
+    "captions": [
+     "The winged sword.",
+     "The compass.",
+     "The crowned LC.",
+     "Opens April 22"
+    ],
+    "story": "Three close-ups of the capsule marks, each named, then the Rebellion end card with the date"
+   },
+   "pass": true
+  },
+  {
+   "kind": "video",
+   "file": "video/shadow-reel.mp4",
+   "sha256": "249423614decaf72a3eab8382f969e18513314cfaf2209fa1de5597d1e144295",
+   "problems": [],
+   "notes": [
+    "silent audio track, as planned",
+    "caption on screen in 18 of 22 sampled seconds",
+    "22.0 seconds, 1080 by 1920, 22 frames sampled"
+   ],
+   "seconds": 22,
+   "sheet": "sheets/video-shadow-reel-sheet.png",
+   "plan": {
+    "post": "ig-021",
+    "captions": [
+     "Five pieces.",
+     "One world.",
+     "From the Lumina Saga.",
+     "In shadow, for now.",
+     "Names soon.",
+     "Opens April 22"
+    ],
+    "story": "All five pieces one after another in deep, blurred shadow so no names or slogans can be read, five short lines, then the end card with the date"
+   },
+   "pass": true
+  },
+  {
+   "kind": "video",
+   "file": "video/empires-reel.mp4",
+   "sha256": "bd6fefa2a125b0703d68e1ab79789fef25b3d6a0183e0b8570e9a9edd9bf0a9b",
+   "problems": [],
+   "notes": [
+    "silent audio track, as planned",
+    "caption on screen in 18 of 22 sampled seconds",
+    "22.0 seconds, 1080 by 1920, 22 frames sampled"
+   ],
+   "seconds": 22,
+   "sheet": "sheets/video-empires-reel-sheet.png",
+   "plan": {
+    "post": "ig-022",
+    "captions": [
+     "The Empires Fall Hoodie.",
+     "LC at the heart.",
+     "Empires fall. She doesn’t.",
+     "The winged sword across the back.",
+     "Heavyweight fleece.",
+     "Opens April 22"
+    ],
+    "story": "The Empires Fall Hoodie on a model from the back, then close-ups of the LC monogram, the back lines and the winged sword, then the fleece, then the end card"
+   },
+   "pass": true
+  },
+  {
+   "kind": "video",
+   "file": "video/lineup-reel.mp4",
+   "sha256": "0a4d11edfd6e91d2a0b4efc31472130b65e0a7f10f47d2c09909dc876fc26479",
+   "problems": [],
+   "notes": [
+    "silent audio track, as planned",
+    "caption on screen in 18 of 22 sampled seconds",
+    "22.0 seconds, 1080 by 1920, 22 frames sampled"
+   ],
+   "seconds": 22,
+   "sheet": "sheets/video-lineup-reel-sheet.png",
+   "plan": {
+    "post": "ig-023",
+    "captions": [
+     "The Empires Fall Hoodie",
+     "The Revolution Hoodie",
+     "The Power Tee",
+     "The Rebellion Tee",
+     "The Legacies Crop Tee",
+     "April 22 · 10 AM Eastern"
+    ],
+    "story": "All five pieces one after another, each named, then the end card with the date and time"
+   },
+   "pass": true
+  },
+  {
+   "kind": "video",
+   "file": "video/launch-reel.mp4",
+   "sha256": "e8a91caea19a2f1e196fdfb6c13e4ea077fde1a9d3d72ffa3de92dd5e9eb1926",
+   "problems": [],
+   "notes": [
+    "silent audio track, as planned",
+    "caption on screen in 21 of 26 sampled seconds",
+    "25.7 seconds, 1080 by 1920, 26 frames sampled"
+   ],
+   "seconds": 25.7,
+   "sheet": "sheets/video-launch-reel-sheet.png",
+   "plan": {
+    "post": "ig-025",
+    "captions": [
+     "Rebellion is open.",
+     "Five pieces.",
+     "One world.",
+     "Fourteen days.",
+     "Until May 6.",
+     "Then the archive.",
+     "Open now"
+    ],
+    "story": "A crown card saying Rebellion is open, then all five pieces one after another with short lines, then the end card saying it is open now"
+   },
+   "pass": true
+  },
+  {
+   "kind": "video",
+   "file": "video/lumina-intro-reel.mp4",
+   "sha256": "51c10305a4e05954f38c4d42ffcd9627b3b2515f67428185819e552a90775a04",
+   "problems": [],
+   "notes": [
+    "silent audio track, as planned",
+    "caption on screen in 6 of 8 sampled seconds",
+    "7.5 seconds, 1080 by 1920, 8 frames sampled"
+   ],
+   "seconds": 7.5,
+   "sheet": "sheets/video-lumina-intro-reel-sheet.png",
+   "plan": {
+    "post": "ig-001",
+    "captions": [
+     "LUMINA",
+     "WEAR THE REVOLUTION"
+    ],
+    "story": "The LUMINA crown and wordmark with WEAR THE REVOLUTION fade in from black, hold, and fade out"
+   },
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/author-01-meet.jpg",
+   "sha256": "8bf63d709d44c5b5d279e01be3419048d0484bfea9005a7d366bddebf20caa82",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-author-01-meet-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/author-02-book.jpg",
+   "sha256": "06ca7b9b24515baf1cb04169f998ffac6ae12bd7c42c727cfe43c3468a017b65",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-author-02-book-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/author-03-world-1.jpg",
+   "sha256": "e03c8071cbf9dec0a69c40f878495aa08201e4264b5ffbde34b1095dff9282e6",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-author-03-world-1-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/author-04-world-2.jpg",
+   "sha256": "0304951be0d099cf47ad70bd28605c57448054c7fb5377c23a3740bbc638ba00",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-author-04-world-2-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/author-05-world-3.jpg",
+   "sha256": "50735b25e0817790094197ba368826919cab63664961254ce719d6c5b9ae0400",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-author-05-world-3-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/author-06-which-side.jpg",
+   "sha256": "cf7f340b54ab7b0f93a2ada251c10c2abd56f1bab42998870899d39569c810a6",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-author-06-which-side-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-01-your-world-worn.jpg",
+   "sha256": "d1a4569494147d0fbe10dbb81026f4308ebc29386525bc5e4a9e3ee144213f52",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-01-your-world-worn-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-02-three-in-2027.jpg",
+   "sha256": "6ecb2e9db6f6dd3b79d077b19d73e2d95b9cb8c4ac3c8854500ccf6bf38ce83b",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-02-three-in-2027-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-03-how-0-cover.jpg",
+   "sha256": "6b7552de8e5e11ee68718254cdd84374fcb10f42442170dc30f5491a476a3d45",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-03-how-0-cover-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-03-how-1.jpg",
+   "sha256": "772e5b8369a9fa28b756b74222668e1b7b4a1ea303d591afd2aba263c9395d1a",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-03-how-1-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-03-how-2.jpg",
+   "sha256": "7858d1a2100748a1f3881e31679865f8d28a0f25aa33d4d2b8ad0d16f4c95a8e",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-03-how-2-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-03-how-3.jpg",
+   "sha256": "c6dbf2a65778d2ee60e71dd31f6dfeb9353f0e407f6d857061b067de7d85b081",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-03-how-3-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-03-how-4.jpg",
+   "sha256": "3200dd807ee6a3cdc36002a1f854545516dc4afa9df94da1b18d86e27b0c3a14",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-03-how-4-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-04-receive-a.jpg",
+   "sha256": "438e0c7d0f74710fff10ebaf231ae57607cc295d1c2f218eab059a17a54584f4",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-04-receive-a-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-04-receive-b.jpg",
+   "sha256": "b2d343ec24de8d8da329993eefc6847f7f743e3b9ae4907366247b39506f0010",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-04-receive-b-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-05-openings.jpg",
+   "sha256": "45033a0c9d0648724695f20a2bbf60809d0879737c88c52fbb82c223af8a160d",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-05-openings-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-06-they-know-the-symbol.jpg",
+   "sha256": "ddb710bac51d7a8e721bbeca09aed122733804a52e9466186106abe3535aaaac",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-06-they-know-the-symbol-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-07-left-1.jpg",
+   "sha256": "0fa7d6cadd8002daf0bcbec940a56355377204a7ce75e2e06c4a99e905cf7924",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-07-left-1-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-07-left-2.jpg",
+   "sha256": "957352d600e1a24538266fe03c256d3df1e5e8037840d5b5adb97567a150745a",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-07-left-2-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/collab-07-left-3.jpg",
+   "sha256": "22b013c895e0245e9c1928c127a13d7d439fd225917fcd17d55b4326ef3503d8",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-collab-07-left-3-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/gift-note.jpg",
+   "sha256": "2d152ec1330493d74a8735c4e5ab2c1dd175e34342ef16dec2e3a250b1e2fb2f",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-gift-note-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/into-the-archive.jpg",
+   "sha256": "fe1a467f6262743920be557e159c8e55ee1ab436f9c12bf4d491fb0ff4d34f13",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-into-the-archive-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/last-day.jpg",
+   "sha256": "722b223d93611b27b67ececf6aace15f30ea75ae73edf3dc11b665cc8522e610",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-last-day-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/one-week-left.jpg",
+   "sha256": "adbe5cb19841bfd6ea4866b9191d07fd10f77ebf09fba73e5ae1cbf6255899f1",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-one-week-left-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/piece-01-empires-fall.jpg",
+   "sha256": "1c94ad5489bab88451f2f44994660603b2d474fb331b109266232770547ffc38",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-piece-01-empires-fall-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/piece-02-revolution.jpg",
+   "sha256": "6feff67ddaa94a3d01d7bc26b872d64de5d11f1cb7f09ba3523acb28bfe9c204",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-piece-02-revolution-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/piece-03-power.jpg",
+   "sha256": "9a07d4958372ffcc627d58e21a17074fc35ff28e6e8305cd65cbfe7ae0dcb722",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-piece-03-power-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/piece-04-rebellion.jpg",
+   "sha256": "d95104e0bb6125b8b37a76e2e4b9f19291ccf25cdfc3d4616eddf93e8e087e54",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-piece-04-rebellion-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/piece-05-legacies.jpg",
+   "sha256": "2bd36d9f2f756882839682cca72ecb328f8e0dd40cf041655ffa6e0e1e08472e",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-piece-05-legacies-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/w01-a-wear-the-revolution.jpg",
+   "sha256": "1cba48309f5a05ca14cf08a269f1aaca7a348769460cc03c6a5e89fe3dbcfd1b",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-w01-a-wear-the-revolution-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/w01-b1-what-lumina-is.jpg",
+   "sha256": "4dc231211a400045c1b64da6969f258501b4472dd334b684feab2e66e4e422f2",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-w01-b1-what-lumina-is-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/w01-b2-fourteen-days.jpg",
+   "sha256": "09cd845341c93428ca440688ca32eabc880a5f060ef591dfa9024a9e67f2925d",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-w01-b2-fourteen-days-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/w01-b3-join-the-list.jpg",
+   "sha256": "2b12f980f434aa978d4c78a1008242a7f2449a183d57bef959150d37662dc845",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-w01-b3-join-the-list-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "instagram/w02-rebellion-announce.jpg",
+   "sha256": "10dacce01bc4b533eb93c5f9c2fd6cf3e9f77485b9fa96b4992f44fc01fb7e5e",
+   "problems": [],
+   "notes": [
+    "1080 by 1350"
+   ],
+   "sheet": "sheets/instagram-w02-rebellion-announce-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-collab-left-1.jpg",
+   "sha256": "ef0709ed5eb132c36c25ccdd0fdb6cf572169afac7f5d07f90e34f1c49f6a49e",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-collab-left-1-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-collab-left-2.jpg",
+   "sha256": "d16e70f01125f53984b1c1719c5711167550101b8994c340ec0e0460f7f1572f",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-collab-left-2-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-collab-left-3.jpg",
+   "sha256": "83c6d714c8c220925a6c612dda807766ef28044309d4bcb8e130afe2433907f6",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-collab-left-3-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-01.jpg",
+   "sha256": "721b11a3d7e7d659641630ca761f929a2b86b28730a4e555e27688bf07633dec",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-01-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-02.jpg",
+   "sha256": "17e86d6bb47c05a2edfc267273cbac3bb350bab8722c7d70ed75fd3c8ce6e255",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-02-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-03.jpg",
+   "sha256": "db690ae67487572831abccf9e073659d98b82be9a26ef97c3d2fa6a6f37c6ea5",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-03-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-04.jpg",
+   "sha256": "29817726a92ca3db45679990bd802e99402f81e97c6b9f99d9d70a38ae78a1f7",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-04-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-05.jpg",
+   "sha256": "aab35116f8138bdcda048775b276c0d9c8c3963915dfd41678602078f861bc5f",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-05-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-06.jpg",
+   "sha256": "5ad1d0e7a6617e6de9f9b501d3889e0441e980cfa54efcabaf1b5acdfb60d1d3",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-06-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-07.jpg",
+   "sha256": "ea2c36f4920a45ce1844c66595a800f6c647e75183a334c7d6d733c1748c0b6b",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-07-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-10.jpg",
+   "sha256": "cfb90354f474c08aa2d386f1a94eaadef19e0244a81d523a7111171d2eb4d0b6",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-10-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-17.jpg",
+   "sha256": "7d76e6dac658ccd089031c3930eb469e6af9bec117b05911601dc72eef994e6a",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-17-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-24.jpg",
+   "sha256": "51828b77053229ea9766ffc16f82ed8d81925825176f35903c01bc1d5ae8e9e7",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-24-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-31.jpg",
+   "sha256": "b4d93dbf67c0845817bf7d197ebc245d3d2bc51057a1f745e07c91c8f0e202c8",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-31-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-38.jpg",
+   "sha256": "50acf33ec84ecee0da913ceb46979b77b54a986dea60b8dd407c3f9cd15d9539",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-38-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-45.jpg",
+   "sha256": "3df6cd94d8b538241b3c028b8603a68a02a3813bda58e60d0ce550e75771ec7f",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-45-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-52.jpg",
+   "sha256": "49cb6c32b8f54cb37746818412e10ad5934e44849277e314e00e89aaceb18e45",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-52-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-59.jpg",
+   "sha256": "31cbb3f6eefa31371657b53405ac50d69b948c6da76801fac299ba9d66771696",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-59-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-66.jpg",
+   "sha256": "a33feca8e561733f755221663a723a1f75d851afcf68f300148bad6bea72b5be",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-66-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-73.jpg",
+   "sha256": "530e41aaa0aea8ddef140486bcf36a197ef1201c078eba5b5fcba7f5031316d8",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-73-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-countdown-80.jpg",
+   "sha256": "24dac17b4142e0ef5d22144587850dab59569051bffd216a7cf7f546a1f1ea45",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-countdown-80-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "stories/story-early-door.jpg",
+   "sha256": "4b0af97b6acbec4a058dad8748154ba749d8e072783c72630f619c70bbf4550b",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/stories-story-early-door-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/author-01-meet.jpg",
+   "sha256": "3c20d1d29e1343ac49c2b94fce90ae94846eac3a487c144945e9dd1966cda34c",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-author-01-meet-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/author-02-book.jpg",
+   "sha256": "84d23f31b13e19a4ac1f96cd4f6abbe2698beb07fd5fe24be33f1a7305f5f311",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-author-02-book-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/author-03-world-1.jpg",
+   "sha256": "4cf1d922219bfda1d5c3c3cd8f106e1312f7d461cfe91a222883c06d8f0a8eb2",
+   "problems": [
+    "the picture is blank or almost one flat colour"
+   ],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-author-03-world-1-sheet.png",
+   "plan": null,
+   "pass": false
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/author-04-world-2.jpg",
+   "sha256": "9c4736ddd6cdb456352eb1bfaa9da4ee0dd34fc834a31ae956eefa4a18a96c14",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-author-04-world-2-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/author-05-world-3.jpg",
+   "sha256": "77c36c2192a4d46273533e6745156b367c497233258cf12f551ab8928f3a484c",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-author-05-world-3-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/author-06-which-side.jpg",
+   "sha256": "8f4e9022f0913ce1b9dff8a9e371ebd897129acf9ebeda3512b2124147439392",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-author-06-which-side-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-01-your-world-worn.jpg",
+   "sha256": "5b83d085f455498af3d933d5ef6df457810332bcbd67efc5e7c17c3e618ae2b8",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-01-your-world-worn-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-02-three-in-2027.jpg",
+   "sha256": "a46c9d553e054ce65e9b19137e969458d08ec235f993d6899050af406368f0e8",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-02-three-in-2027-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-03-how-0-cover.jpg",
+   "sha256": "feb204596bdf3c4353fee6ac4f51a76419d44e6ead31103e21e0eeb6bdc11d86",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-03-how-0-cover-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-03-how-1.jpg",
+   "sha256": "15c6657cfd880c07be36f6dda0f8a471b7f217b1bd4565eb6d2bc18cf090b33c",
+   "problems": [
+    "the picture is blank or almost one flat colour"
+   ],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-03-how-1-sheet.png",
+   "plan": null,
+   "pass": false
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-03-how-2.jpg",
+   "sha256": "c3e4bac085f0ef9183f4617a992a04f937ef25d3c25f7743211167b2ac4c961e",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-03-how-2-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-03-how-3.jpg",
+   "sha256": "d2c6e16529d99439b67e1e7531bfa067bdbc92e47cfb56ee3f5600781a5a5d41",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-03-how-3-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-03-how-4.jpg",
+   "sha256": "b9a76da869d264a05a51bc8531bf6e6f6b646a468a1656fffce2748fc2efd696",
+   "problems": [
+    "the picture is blank or almost one flat colour"
+   ],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-03-how-4-sheet.png",
+   "plan": null,
+   "pass": false
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-04-receive-a.jpg",
+   "sha256": "1a8a1f901602ea44655eca6674bced568ed2d3c22f4e885c820879d4a6fe2912",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-04-receive-a-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-04-receive-b.jpg",
+   "sha256": "0d092ef4435c82a16e7e1239715263608e30196c3a073c2d91b4236d4ec7e874",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-04-receive-b-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-05-openings.jpg",
+   "sha256": "4386fc7d91c105be23fb977350400f340dd139539136bd89889aa6976f596b24",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-05-openings-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-06-they-know-the-symbol.jpg",
+   "sha256": "151ba059a126971526e4a87661fb5966ec31f3d0f22a71e20ffdd52acd8cac57",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-06-they-know-the-symbol-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-07-left-1.jpg",
+   "sha256": "efcb419731dce26152d612a2c6e03fe7691802ec51a60ce7dd579e6d56dde9b4",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-07-left-1-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-07-left-2.jpg",
+   "sha256": "808d72e82244d08c2a0a701abf5a98c15f7a10e60b03cc2ac429e2fba9332f85",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-07-left-2-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/collab-07-left-3.jpg",
+   "sha256": "c9b2003a8dcad76a8a598d7bfa588e292b1313a3d5552a89bb254c699e4bae1d",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-collab-07-left-3-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/gift-note.jpg",
+   "sha256": "0619a6a68cf0ad4ec60e94871eb68a1c4fd39b3d14b5c633af7131a124546ebc",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-gift-note-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/into-the-archive.jpg",
+   "sha256": "2aa8f5f9366f10e917f33a579b75546f24984f08a8f21870736256cebb652ccc",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-into-the-archive-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/last-day.jpg",
+   "sha256": "d7079eab50f70b6f68d8ad31c35ccc76ea920ad7615ee8de3d2ac7f8e1e06951",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-last-day-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/one-week-left.jpg",
+   "sha256": "dbdb96db84832321648f7aa029296b2891ecfc393366d966006ebdfcbfa9113b",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-one-week-left-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/piece-01-empires-fall.jpg",
+   "sha256": "e870803be5d79b57b70614913087fb2cf84bf1e892526369f55ef0f9d390367d",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-piece-01-empires-fall-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/piece-02-revolution.jpg",
+   "sha256": "9777a1e1eeff0052aaf85da5d6a6ce4164e264eb606e5e9f2e412764e53a11ad",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-piece-02-revolution-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/piece-03-power.jpg",
+   "sha256": "74514c412661a10cbef8c027e86b5d8f6bbe7495221a2bdcdcb757c44f16f59e",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-piece-03-power-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/piece-04-rebellion.jpg",
+   "sha256": "5c2bc3ab1c6402605de3b9934863865a1af662877dd2084289b440e480501d63",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-piece-04-rebellion-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/piece-05-legacies.jpg",
+   "sha256": "71c78834dd78d696482ce6ad5d04858610a0c4f63469725f54d0b71eaca87550",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-piece-05-legacies-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/w01-a-wear-the-revolution.jpg",
+   "sha256": "ab1d9175fed07132c2ce2a925b5efbf55ae268524ee4b7355ecbe407b7fe0399",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-w01-a-wear-the-revolution-sheet.png",
+   "plan": null,
+   "pass": true
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/w01-b1-what-lumina-is.jpg",
+   "sha256": "0c6e79250befe8e1a4861378e4643081865b419655024eaa635a850d51efb8b1",
+   "problems": [
+    "the picture is blank or almost one flat colour"
+   ],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-w01-b1-what-lumina-is-sheet.png",
+   "plan": null,
+   "pass": false
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/w01-b2-fourteen-days.jpg",
+   "sha256": "d72dfc226b5be7d59289fe0e24b8c6693400ed4d602f4d9b0b9aeeeb96d9bc84",
+   "problems": [
+    "the picture is blank or almost one flat colour"
+   ],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-w01-b2-fourteen-days-sheet.png",
+   "plan": null,
+   "pass": false
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/w01-b3-join-the-list.jpg",
+   "sha256": "bf2572bb6ba47673aeb9957d0db89779c2692f97b261ab26784fc5b51f48a58c",
+   "problems": [
+    "the picture is blank or almost one flat colour"
+   ],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-w01-b3-join-the-list-sheet.png",
+   "plan": null,
+   "pass": false
+  },
+  {
+   "kind": "picture",
+   "file": "tiktok/w02-rebellion-announce.jpg",
+   "sha256": "39a9dd05749f27243ab1493483b421a9ae005ee48f322b4e1769b52b2140033e",
+   "problems": [],
+   "notes": [
+    "1080 by 1920"
+   ],
+   "sheet": "sheets/tiktok-w02-rebellion-announce-sheet.png",
+   "plan": null,
+   "pass": true
+  }
+ ]
+}

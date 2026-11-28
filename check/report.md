@@ -1,0 +1,100 @@
+# Media check
+
+Checked 2026-11-28T15:42:31.833Z. 90 of 96 files passed.
+
+- PASS video/marks-reel.mp4: silent audio track, as planned; caption on screen in 12 of 15 sampled seconds; 14.6 seconds, 1080 by 1920, 15 frames sampled. Contact sheet: sheets/video-marks-reel-sheet.png
+- PASS video/shadow-reel.mp4: silent audio track, as planned; caption on screen in 18 of 22 sampled seconds; 22.0 seconds, 1080 by 1920, 22 frames sampled. Contact sheet: sheets/video-shadow-reel-sheet.png
+- PASS video/empires-reel.mp4: silent audio track, as planned; caption on screen in 18 of 22 sampled seconds; 22.0 seconds, 1080 by 1920, 22 frames sampled. Contact sheet: sheets/video-empires-reel-sheet.png
+- PASS video/lineup-reel.mp4: silent audio track, as planned; caption on screen in 18 of 22 sampled seconds; 22.0 seconds, 1080 by 1920, 22 frames sampled. Contact sheet: sheets/video-lineup-reel-sheet.png
+- PASS video/launch-reel.mp4: silent audio track, as planned; caption on screen in 21 of 26 sampled seconds; 25.7 seconds, 1080 by 1920, 26 frames sampled. Contact sheet: sheets/video-launch-reel-sheet.png
+- PASS video/lumina-intro-reel.mp4: silent audio track, as planned; caption on screen in 6 of 8 sampled seconds; 7.5 seconds, 1080 by 1920, 8 frames sampled. Contact sheet: sheets/video-lumina-intro-reel-sheet.png
+- PASS instagram/author-01-meet.jpg: 1080 by 1350. Contact sheet: sheets/instagram-author-01-meet-sheet.png
+- PASS instagram/author-02-book.jpg: 1080 by 1350. Contact sheet: sheets/instagram-author-02-book-sheet.png
+- PASS instagram/author-03-world-1.jpg: 1080 by 1350. Contact sheet: sheets/instagram-author-03-world-1-sheet.png
+- PASS instagram/author-04-world-2.jpg: 1080 by 1350. Contact sheet: sheets/instagram-author-04-world-2-sheet.png
+- PASS instagram/author-05-world-3.jpg: 1080 by 1350. Contact sheet: sheets/instagram-author-05-world-3-sheet.png
+- PASS instagram/author-06-which-side.jpg: 1080 by 1350. Contact sheet: sheets/instagram-author-06-which-side-sheet.png
+- PASS instagram/collab-01-your-world-worn.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-01-your-world-worn-sheet.png
+- PASS instagram/collab-02-three-in-2027.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-02-three-in-2027-sheet.png
+- PASS instagram/collab-03-how-0-cover.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-03-how-0-cover-sheet.png
+- PASS instagram/collab-03-how-1.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-03-how-1-sheet.png
+- PASS instagram/collab-03-how-2.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-03-how-2-sheet.png
+- PASS instagram/collab-03-how-3.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-03-how-3-sheet.png
+- PASS instagram/collab-03-how-4.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-03-how-4-sheet.png
+- PASS instagram/collab-04-receive-a.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-04-receive-a-sheet.png
+- PASS instagram/collab-04-receive-b.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-04-receive-b-sheet.png
+- PASS instagram/collab-05-openings.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-05-openings-sheet.png
+- PASS instagram/collab-06-they-know-the-symbol.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-06-they-know-the-symbol-sheet.png
+- PASS instagram/collab-07-left-1.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-07-left-1-sheet.png
+- PASS instagram/collab-07-left-2.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-07-left-2-sheet.png
+- PASS instagram/collab-07-left-3.jpg: 1080 by 1350. Contact sheet: sheets/instagram-collab-07-left-3-sheet.png
+- PASS instagram/gift-note.jpg: 1080 by 1350. Contact sheet: sheets/instagram-gift-note-sheet.png
+- PASS instagram/into-the-archive.jpg: 1080 by 1350. Contact sheet: sheets/instagram-into-the-archive-sheet.png
+- PASS instagram/last-day.jpg: 1080 by 1350. Contact sheet: sheets/instagram-last-day-sheet.png
+- PASS instagram/one-week-left.jpg: 1080 by 1350. Contact sheet: sheets/instagram-one-week-left-sheet.png
+- PASS instagram/piece-01-empires-fall.jpg: 1080 by 1350. Contact sheet: sheets/instagram-piece-01-empires-fall-sheet.png
+- PASS instagram/piece-02-revolution.jpg: 1080 by 1350. Contact sheet: sheets/instagram-piece-02-revolution-sheet.png
+- PASS instagram/piece-03-power.jpg: 1080 by 1350. Contact sheet: sheets/instagram-piece-03-power-sheet.png
+- PASS instagram/piece-04-rebellion.jpg: 1080 by 1350. Contact sheet: sheets/instagram-piece-04-rebellion-sheet.png
+- PASS instagram/piece-05-legacies.jpg: 1080 by 1350. Contact sheet: sheets/instagram-piece-05-legacies-sheet.png
+- PASS instagram/w01-a-wear-the-revolution.jpg: 1080 by 1350. Contact sheet: sheets/instagram-w01-a-wear-the-revolution-sheet.png
+- PASS instagram/w01-b1-what-lumina-is.jpg: 1080 by 1350. Contact sheet: sheets/instagram-w01-b1-what-lumina-is-sheet.png
+- PASS instagram/w01-b2-fourteen-days.jpg: 1080 by 1350. Contact sheet: sheets/instagram-w01-b2-fourteen-days-sheet.png
+- PASS instagram/w01-b3-join-the-list.jpg: 1080 by 1350. Contact sheet: sheets/instagram-w01-b3-join-the-list-sheet.png
+- PASS instagram/w02-rebellion-announce.jpg: 1080 by 1350. Contact sheet: sheets/instagram-w02-rebellion-announce-sheet.png
+- PASS stories/story-collab-left-1.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-collab-left-1-sheet.png
+- PASS stories/story-collab-left-2.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-collab-left-2-sheet.png
+- PASS stories/story-collab-left-3.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-collab-left-3-sheet.png
+- PASS stories/story-countdown-01.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-01-sheet.png
+- PASS stories/story-countdown-02.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-02-sheet.png
+- PASS stories/story-countdown-03.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-03-sheet.png
+- PASS stories/story-countdown-04.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-04-sheet.png
+- PASS stories/story-countdown-05.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-05-sheet.png
+- PASS stories/story-countdown-06.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-06-sheet.png
+- PASS stories/story-countdown-07.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-07-sheet.png
+- PASS stories/story-countdown-10.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-10-sheet.png
+- PASS stories/story-countdown-17.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-17-sheet.png
+- PASS stories/story-countdown-24.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-24-sheet.png
+- PASS stories/story-countdown-31.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-31-sheet.png
+- PASS stories/story-countdown-38.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-38-sheet.png
+- PASS stories/story-countdown-45.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-45-sheet.png
+- PASS stories/story-countdown-52.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-52-sheet.png
+- PASS stories/story-countdown-59.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-59-sheet.png
+- PASS stories/story-countdown-66.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-66-sheet.png
+- PASS stories/story-countdown-73.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-73-sheet.png
+- PASS stories/story-countdown-80.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-countdown-80-sheet.png
+- PASS stories/story-early-door.jpg: 1080 by 1920. Contact sheet: sheets/stories-story-early-door-sheet.png
+- PASS tiktok/author-01-meet.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-author-01-meet-sheet.png
+- PASS tiktok/author-02-book.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-author-02-book-sheet.png
+- FAIL tiktok/author-03-world-1.jpg: the picture is blank or almost one flat colour; 1080 by 1920. Contact sheet: sheets/tiktok-author-03-world-1-sheet.png
+- PASS tiktok/author-04-world-2.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-author-04-world-2-sheet.png
+- PASS tiktok/author-05-world-3.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-author-05-world-3-sheet.png
+- PASS tiktok/author-06-which-side.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-author-06-which-side-sheet.png
+- PASS tiktok/collab-01-your-world-worn.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-01-your-world-worn-sheet.png
+- PASS tiktok/collab-02-three-in-2027.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-02-three-in-2027-sheet.png
+- PASS tiktok/collab-03-how-0-cover.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-03-how-0-cover-sheet.png
+- FAIL tiktok/collab-03-how-1.jpg: the picture is blank or almost one flat colour; 1080 by 1920. Contact sheet: sheets/tiktok-collab-03-how-1-sheet.png
+- PASS tiktok/collab-03-how-2.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-03-how-2-sheet.png
+- PASS tiktok/collab-03-how-3.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-03-how-3-sheet.png
+- FAIL tiktok/collab-03-how-4.jpg: the picture is blank or almost one flat colour; 1080 by 1920. Contact sheet: sheets/tiktok-collab-03-how-4-sheet.png
+- PASS tiktok/collab-04-receive-a.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-04-receive-a-sheet.png
+- PASS tiktok/collab-04-receive-b.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-04-receive-b-sheet.png
+- PASS tiktok/collab-05-openings.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-05-openings-sheet.png
+- PASS tiktok/collab-06-they-know-the-symbol.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-06-they-know-the-symbol-sheet.png
+- PASS tiktok/collab-07-left-1.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-07-left-1-sheet.png
+- PASS tiktok/collab-07-left-2.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-07-left-2-sheet.png
+- PASS tiktok/collab-07-left-3.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-collab-07-left-3-sheet.png
+- PASS tiktok/gift-note.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-gift-note-sheet.png
+- PASS tiktok/into-the-archive.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-into-the-archive-sheet.png
+- PASS tiktok/last-day.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-last-day-sheet.png
+- PASS tiktok/one-week-left.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-one-week-left-sheet.png
+- PASS tiktok/piece-01-empires-fall.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-piece-01-empires-fall-sheet.png
+- PASS tiktok/piece-02-revolution.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-piece-02-revolution-sheet.png
+- PASS tiktok/piece-03-power.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-piece-03-power-sheet.png
+- PASS tiktok/piece-04-rebellion.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-piece-04-rebellion-sheet.png
+- PASS tiktok/piece-05-legacies.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-piece-05-legacies-sheet.png
+- PASS tiktok/w01-a-wear-the-revolution.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-w01-a-wear-the-revolution-sheet.png
+- FAIL tiktok/w01-b1-what-lumina-is.jpg: the picture is blank or almost one flat colour; 1080 by 1920. Contact sheet: sheets/tiktok-w01-b1-what-lumina-is-sheet.png
+- FAIL tiktok/w01-b2-fourteen-days.jpg: the picture is blank or almost one flat colour; 1080 by 1920. Contact sheet: sheets/tiktok-w01-b2-fourteen-days-sheet.png
+- FAIL tiktok/w01-b3-join-the-list.jpg: the picture is blank or almost one flat colour; 1080 by 1920. Contact sheet: sheets/tiktok-w01-b3-join-the-list-sheet.png
+- PASS tiktok/w02-rebellion-announce.jpg: 1080 by 1920. Contact sheet: sheets/tiktok-w02-rebellion-announce-sheet.png
